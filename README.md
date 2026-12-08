@@ -3,6 +3,9 @@ _Last Updated: October 8, 2026_
 
 ## Latest Release
 
+> [!NOTE]
+> **NFC support is coming soon.** NFC functionality for use with the UNRIVAL app will arrive in a new firmware version. The current release (V1.260330) does not include it.
+
 [V1.00.006 - COLORado Solo Pod E](https://github.com/Chauvet-Pro/COLORADOSOLOPODE/blob/79572194bc1e95df0d17e84a9db44b14338760fd/Firmware/V1.00.006.zip)
 - Fixed the RDM model ID issue (showing a number).
 
@@ -11,8 +14,6 @@ _Last Updated: October 8, 2026_
 [V1.260330 - COLORado Solo Pod E](https://github.com/Chauvet-Pro/COLORADOSOLOPODE/blob/920ab9b04a8a4ddcf5b0239306933e4508e9add2/Firmware/V1.260330.zip)
 - Initial release software
 
-> [!NOTE]
-> **NFC support is coming soon.** NFC functionality for use with the UNRIVAL app will arrive in a new firmware version. The current release (V1.260330) does not include it.
 
 ---
 
