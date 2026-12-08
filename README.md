@@ -26,6 +26,3 @@ For detailed instructions, refer to the User Manual:
 [https://chauvetprofessional.com/product/FIXTURENAME/#downloads](https://chauvetprofessional.com/wp-content/uploads/2026/03/COLORado_Solo_Pod_E_UM_Rev1.pdf).
 
 ---
-
-**Notes:**
-- N/A
